@@ -185,3 +185,5 @@ pytest tests -v
 3. **Xác nhận kép trước khi ghi**: Việc tạo đơn và hủy đơn bắt buộc phải có bước xác nhận rõ ràng từ khách hàng.
 4. **Chống Prompt Injection**: Mọi chuỗi đầu vào được cô lập hoàn toàn khỏi chỉ thị hệ thống, không bao giờ thực thi lệnh can thiệp vào vai trò của bot.
 
+#   D u a n t u v a n g i a o h a n g  
+ 
