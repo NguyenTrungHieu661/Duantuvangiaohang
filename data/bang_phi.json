@@ -1,0 +1,74 @@
+{
+  "base_rates": {
+    "noi_thanh": { "tieu_chuan": 15000, "nhanh": 25000, "hoa_toc": 45000 },
+    "ngoai_thanh": { "tieu_chuan": 20000, "nhanh": 35000, "hoa_toc": 60000 },
+    "lien_tinh": { "tieu_chuan": 25000, "nhanh": 40000, "hoa_toc": null }
+  },
+  "weight_surcharge": [
+    { "from_kg": 0, "to_kg": 1, "fee": 0 },
+    { "from_kg": 1, "to_kg": 3, "fee": 5000 },
+    { "from_kg": 3, "to_kg": 5, "fee": 12000 },
+    { "from_kg": 5, "to_kg": 10, "fee": 25000 },
+    { "from_kg": 10, "to_kg": 20, "fee": 45000 },
+    { "from_kg": 20, "to_kg": 30, "fee": 70000 }
+  ],
+  "insurance_rate": 0.015,
+  "insurance_min": 5000,
+  "cod_rate": 0.01,
+  "cod_min": 10000,
+  "delivery_time": {
+    "noi_thanh": { "tieu_chuan": "2-3 ngày", "nhanh": "Trong ngày - 1 ngày", "hoa_toc": "2-4 giờ" },
+    "ngoai_thanh": { "tieu_chuan": "3-4 ngày", "nhanh": "1-2 ngày", "hoa_toc": "4-6 giờ" },
+    "lien_tinh": { "tieu_chuan": "3-5 ngày", "nhanh": "1-2 ngày", "hoa_toc": null }
+  },
+  "provinces_same_city": {
+    "ho_chi_minh": [
+      "Quận 1", "Quận 3", "Quận 4", "Quận 5", "Quận 6", "Quận 7", "Quận 8",
+      "Quận 10", "Quận 11", "Quận 12", "Bình Thạnh", "Gò Vấp", "Phú Nhuận",
+      "Tân Bình", "Tân Phú", "Bình Tân", "Thủ Đức", "Nhà Bè", "Hóc Môn",
+      "Củ Chi", "Bình Chánh", "Cần Giờ"
+    ],
+    "ha_noi": [
+      "Ba Đình", "Hoàn Kiếm", "Đống Đa", "Hai Bà Trưng", "Thanh Xuân",
+      "Cầu Giấy", "Hoàng Mai", "Long Biên", "Tây Hồ", "Hà Đông",
+      "Nam Từ Liêm", "Bắc Từ Liêm", "Thanh Trì", "Gia Lâm", "Đông Anh",
+      "Sóc Sơn", "Mê Linh", "Hoài Đức", "Đan Phượng", "Thanh Oai"
+    ]
+  },
+  "province_groups": {
+    "dong_bang_song_hong": [
+      "Hà Nội", "Hải Phòng", "Hải Dương", "Hưng Yên", "Bắc Ninh",
+      "Vĩnh Phúc", "Thái Bình", "Nam Định", "Hà Nam", "Ninh Bình"
+    ],
+    "dong_bac": [
+      "Hà Giang", "Cao Bằng", "Lào Cai", "Bắc Kạn", "Lạng Sơn",
+      "Tuyên Quang", "Yên Bái", "Thái Nguyên", "Phú Thọ", "Bắc Giang",
+      "Quảng Ninh"
+    ],
+    "tay_bac": [
+      "Lai Châu", "Điện Biên", "Sơn La", "Hòa Bình"
+    ],
+    "bac_trung_bo": [
+      "Thanh Hóa", "Nghệ An", "Hà Tĩnh", "Quảng Bình", "Quảng Trị",
+      "Thừa Thiên Huế"
+    ],
+    "nam_trung_bo": [
+      "Đà Nẵng", "Quảng Nam", "Quảng Ngãi", "Bình Định", "Phú Yên",
+      "Khánh Hòa", "Ninh Thuận", "Bình Thuận"
+    ],
+    "tay_nguyen": [
+      "Kon Tum", "Gia Lai", "Đắk Lắk", "Đắk Nông", "Lâm Đồng"
+    ],
+    "dong_nam_bo": [
+      "Hồ Chí Minh", "Bình Dương", "Đồng Nai", "Bà Rịa - Vũng Tàu",
+      "Bình Phước", "Tây Ninh"
+    ],
+    "dong_bang_song_cuu_long": [
+      "Long An", "Đồng Tháp", "Tiền Giang", "An Giang", "Bến Tre",
+      "Vĩnh Long", "Trà Vinh", "Hậu Giang", "Kiên Giang", "Sóc Trăng",
+      "Bạc Liêu", "Cà Mau", "Cần Thơ"
+    ]
+  },
+  "max_weight_kg": 30,
+  "max_cod_amount": 20000000
+}

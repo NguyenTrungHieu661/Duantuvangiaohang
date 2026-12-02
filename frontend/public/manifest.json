@@ -1,0 +1,19 @@
+{
+  "name": "Mai - Trợ lý Giao Hàng",
+  "short_name": "Giao Hàng Mai",
+  "description": "Chatbot tư vấn và đặt giao hàng trực tuyến",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ea580c",
+  "theme_color": "#ea580c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+

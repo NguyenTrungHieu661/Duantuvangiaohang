@@ -1,0 +1,14 @@
+.venv/
+.node/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.env
+data/*.db
+data/*.db-shm
+data/*.db-wal
+debug.log
+frontend/dist/
+tests/screenshots/

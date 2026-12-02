@@ -1,0 +1,278 @@
+[
+  {
+    "id": 1,
+    "question": "Cước giao hàng được tính như thế nào?",
+    "related_questions": [
+      "Phí giao hàng bao nhiêu?",
+      "Giá ship tính ra sao?",
+      "Cước phí vận chuyển tính như thế nào?",
+      "Cước vận chuyển phụ thuộc vào yếu tố nào?"
+    ],
+    "answer": "Phí giao hàng (cước phí vận chuyển) được tính minh bạch dựa trên 3 yếu tố: khu vực (Nội thành từ 15,000đ, Ngoại thành từ 20,000đ, Liên tỉnh từ 25,000đ cho kiện ≤ 1kg), gói dịch vụ (Tiêu chuẩn, Giao nhanh, Hỏa tốc) và phụ phí cân nặng. Anh/chị gửi điểm lấy, điểm giao và cân nặng để em tính báo giá chính xác ngay nhé!",
+    "keywords": ["phí ship", "phí giao hàng", "giá ship", "giá giao hàng", "cước phí", "cước vận chuyển", "tính phí", "bao nhiêu tiền ship"],
+    "category": "phi_ship"
+  },
+  {
+    "id": 2,
+    "question": "Thời gian giao hàng dự kiến là bao lâu?",
+    "related_questions": [
+      "Gửi hàng mấy ngày thì tới?",
+      "Bao giờ người nhận nhận được hàng?",
+      "Thời gian vận chuyển mất bao lâu?"
+    ],
+    "answer": "Thời gian giao hàng dự kiến: Nội thành 2–3 ngày (Tiêu chuẩn), trong ngày – 1 ngày (Giao nhanh), 2–4 giờ (Hỏa tốc); Ngoại thành 3–4 ngày (Tiêu chuẩn), 1–2 ngày (Giao nhanh), 4–6 giờ (Hỏa tốc). Tuyến Liên tỉnh: 3–5 ngày (Tiêu chuẩn) hoặc 1–2 ngày (Giao nhanh); hiện chưa hỗ trợ Hỏa tốc liên tỉnh.",
+    "keywords": ["bao lâu", "mấy ngày", "thời gian giao", "thời gian ship", "khi nào nhận được", "bao giờ tới"],
+    "category": "thoi_gian"
+  },
+  {
+    "id": 3,
+    "question": "Có nhận giao hàng liên tỉnh không?",
+    "related_questions": [
+      "Gửi hàng sang tỉnh khác được không?",
+      "Ship tỉnh khác bao nhiêu tiền?",
+      "Bên mình giao hàng toàn quốc chứ?",
+      "Có giao từ tỉnh này sang tỉnh khác không?"
+    ],
+    "answer": "Dạ có ạ! Bên em nhận giao hàng liên tỉnh phủ sóng cả 63 tỉnh thành toàn quốc. Phí cơ bản dưới 1kg chỉ từ 25,000đ với gói Tiêu chuẩn (3–5 ngày) và từ 40,000đ với gói Giao nhanh (1–2 ngày); dịch vụ Hỏa tốc hiện chưa áp dụng cho tuyến liên tỉnh.",
+    "keywords": ["ngoại tỉnh", "liên tỉnh", "tỉnh khác", "ship tỉnh", "giao xa", "toàn quốc", "giao tỉnh"],
+    "category": "khu_vuc"
+  },
+  {
+    "id": 4,
+    "question": "Tra cứu đơn hàng bằng cách nào?",
+    "related_questions": [
+      "Kiểm tra đơn hàng ở đâu?",
+      "Làm sao biết hàng đang ở đâu?",
+      "Tôi muốn xem trạng thái đơn giao hàng."
+    ],
+    "answer": "Anh/chị chỉ cần nhắn mã vận đơn (dạng GH-YYMMDD-XXXX) hoặc số điện thoại người gửi/người nhận ngay tại khung chat này, em sẽ tra cứu hành trình đơn hàng theo thời gian thực ngay lập tức ạ.",
+    "keywords": ["tra cứu", "tracking", "theo dõi", "kiểm tra đơn", "mã đơn hàng", "trạng thái đơn", "đơn tới đâu rồi"],
+    "category": "chung"
+  },
+  {
+    "id": 5,
+    "question": "Tôi có thể hủy đơn hàng không?",
+    "related_questions": [
+      "Muốn hủy đơn thì làm thế nào?",
+      "Đơn đã tạo có bỏ được không?",
+      "Chính sách hủy đơn giao hàng thế nào?"
+    ],
+    "answer": "Anh/chị hoàn toàn có thể hủy đơn miễn phí khi đơn đang ở trạng thái Chờ xác nhận hoặc Chờ lấy hàng (shipper chưa nhận kiện). Nếu shipper đã lấy hàng đi giao, cần liên hệ nhân viên để xử lý hoàn hàng và có thể phát sinh phí hoàn. Anh/chị gửi mã đơn để em kiểm tra giúp nhé!",
+    "keywords": ["hủy đơn", "cancel", "hủy giao", "không giao nữa", "bỏ đơn", "chính sách hủy"],
+    "category": "huy_don"
+  },
+  {
+    "id": 6,
+    "question": "Tôi cần làm gì nếu hàng bị hỏng hoặc thất lạc?",
+    "related_questions": [
+      "Hàng vỡ khi nhận thì xử lý sao?",
+      "Đơn bị mất có được bồi thường không?",
+      "Hàng bị hư hỏng thì đền bù thế nào?",
+      "Tôi muốn báo hàng hóa bị hư hỏng."
+    ],
+    "answer": "Khi phát hiện hàng bị hư hỏng hoặc thất lạc, anh/chị vui lòng gửi mã vận đơn và mô tả sự cố trong vòng 48 giờ để tạo phiếu khiếu nại. Chính sách bồi thường: nếu đơn có mua bảo hiểm hàng hóa (phí 1,5% giá trị khai báo, tối thiểu 5,000đ), hệ thống bồi thường tới 100% giá trị khai báo; nếu không mua bảo hiểm, mức đền bù áp dụng theo quy định giới hạn cước vận chuyển.",
+    "keywords": ["hư hỏng", "mất hàng", "vỡ", "hỏng", "thất lạc", "bồi thường", "đền bù", "hàng bể"],
+    "category": "hang_hu"
+  },
+  {
+    "id": 7,
+    "question": "COD là gì và phí thu hộ bao nhiêu?",
+    "related_questions": [
+      "COD là gì vậy?",
+      "Có thu tiền người nhận rồi chuyển lại cho tôi không?",
+      "Phí thu hộ COD được tính thế nào?",
+      "Tiền thu hộ khi nào được chuyển?"
+    ],
+    "answer": "COD (Cash On Delivery - Giao hàng thu tiền hộ) là dịch vụ shipper thu tiền hàng từ người nhận rồi đối soát chuyển khoản lại cho người gửi. Phí thu hộ COD là 1% số tiền thu hộ (tối thiểu 10,000đ), hạn mức thu hộ tối đa 20,000,000đ/đơn. Tiền COD được hoàn trả trong 1–3 ngày làm việc sau khi giao thành công.",
+    "keywords": ["COD", "Cash On Delivery", "thu hộ", "thu tiền hộ", "thanh toán khi nhận hàng", "phí COD", "tiền thu hộ"],
+    "category": "cod"
+  },
+  {
+    "id": 8,
+    "question": "Phí bảo hiểm hàng hóa là bao nhiêu?",
+    "related_questions": [
+      "Mua bảo hiểm cho kiện hàng thế nào?",
+      "Bảo hiểm hàng gửi được tính ra sao?",
+      "Bảo hiểm hàng hóa như thế nào nếu mất hàng?",
+      "Hàng mất có được bảo hiểm không?"
+    ],
+    "answer": "Phí bảo hiểm hàng hóa bằng 1,5% giá trị hàng khai báo (mức phí tối thiểu 5,000đ). Khi có mua bảo hiểm, nếu chẳng may xảy ra mất hàng hoặc hư hỏng do vận chuyển, anh/chị sẽ được bồi thường thỏa đáng lên đến 100% giá trị khai báo.",
+    "keywords": ["bảo hiểm", "insurance", "phí bảo hiểm", "bảo hiểm hàng", "khai báo giá trị", "mất hàng bảo hiểm"],
+    "category": "bao_hiem"
+  },
+  {
+    "id": 9,
+    "question": "Cuối tuần có giao hàng không?",
+    "related_questions": [
+      "Thứ Bảy có nhận giao không?",
+      "Chủ Nhật shipper có làm việc không?",
+      "Thứ 7 chủ nhật có giao hàng không?",
+      "Có giao hàng vào ngày nghỉ cuối tuần không?"
+    ],
+    "answer": "Dạ bên em vẫn làm việc và giao hàng xuyên suốt cuối tuần (cả Thứ Bảy và Chủ Nhật) tại các khu vực nội thành. Một số tuyến huyện đảo hoặc ngoại thành xa có thể dời lịch phát sang sáng Thứ Hai.",
+    "keywords": ["cuối tuần", "thứ 7", "chủ nhật", "thứ bảy", "ngày nghỉ", "ngày lễ"],
+    "category": "thoi_gian"
+  },
+  {
+    "id": 10,
+    "question": "Kiện hàng được gửi tối đa bao nhiêu cân và kích thước nào?",
+    "related_questions": [
+      "Giới hạn cân nặng mỗi kiện là bao nhiêu?",
+      "Kiện hàng nặng tối đa bao nhiêu kg?",
+      "Hàng nặng 30kg có gửi được không?",
+      "Kiện hàng quá khổ có nhận không?"
+    ],
+    "answer": "Mỗi kiện hàng nhận gửi tối đa 30kg (30 kg), tổng kích thước 3 chiều (Dài + Rộng + Cao) không vượt quá 150cm và chiều dài nhất không quá 100cm. Với kiện hàng nặng trên 30kg hoặc quá khổ, anh/chị có thể tách kiện hoặc liên hệ nhân viên để bố trí xe tải nhỏ hỗ trợ.",
+    "keywords": ["cân nặng", "kích thước", "tối đa", "nặng bao nhiêu", "quá khổ", "quá tải", "30kg", "kg", "kilogram"],
+    "category": "chung"
+  },
+  {
+    "id": 11,
+    "question": "Không liên lạc được với shipper thì làm sao?",
+    "related_questions": [
+      "Shipper không nghe máy, tôi phải làm gì?",
+      "Làm sao liên hệ tài xế giao hàng?",
+      "Tôi không gọi được cho shipper."
+    ],
+    "answer": "Anh/chị vui lòng gửi mã vận đơn và số điện thoại ngay tại khung chat, hệ thống sẽ kết nối điều phối viên kiểm tra vị trí bưu tá và nhắc shipper liên hệ lại với anh/chị trong 15–30 phút ạ.",
+    "keywords": ["shipper", "tài xế", "không liên lạc", "không nghe máy", "không gọi được", "shipper đâu"],
+    "category": "chung"
+  },
+  {
+    "id": 12,
+    "question": "Bên mình có nhận giao hàng dễ vỡ không?",
+    "related_questions": [
+      "Có gửi đồ thủy tinh hoặc gốm sứ dễ vỡ được không?",
+      "Làm sao gửi hàng dễ bể an toàn?",
+      "Tôi muốn gửi đồ dễ vỡ."
+    ],
+    "answer": "Dạ bên em có nhận vận chuyển hàng dễ vỡ (gốm sứ, thủy tinh, đồ điện tử, mỹ phẩm chai lọ). Khi tạo đơn, anh/chị nhớ chọn phân loại Hàng dễ vỡ, bọc chống sốc kỹ và nên đăng ký thêm bảo hiểm hàng hóa để được dán tem ưu tiên nhẹ tay suốt hành trình.",
+    "keywords": ["dễ vỡ", "fragile", "hàng mỏng manh", "thủy tinh", "sứ", "gốm", "gốm sứ", "đồ dễ bể"],
+    "category": "chung"
+  },
+  {
+    "id": 13,
+    "question": "Phí giao hàng nội thành là bao nhiêu?",
+    "related_questions": [
+      "Phí ship nội thành bao nhiêu tiền?",
+      "Ship trong thành phố giá bao nhiêu?",
+      "Giá giao nội thành tiêu chuẩn, nhanh và hỏa tốc?",
+      "Phí ship nội thành dưới 1kg là bao nhiêu?"
+    ],
+    "answer": "Với kiện hàng dưới 1kg giao nội thành, cước cơ bản là 15,000đ (Tiêu chuẩn: 2–3 ngày), 25,000đ (Giao nhanh: trong ngày – 1 ngày) và 45,000đ (Hỏa tốc: 2–4 giờ). Kiện nặng trên 1kg sẽ cộng thêm phụ phí theo nấc cân nặng từ 5,000đ.",
+    "keywords": ["nội thành", "trong thành phố", "giao nội thành", "phí nội thành", "phí ship nội thành", "ship nội thành"],
+    "category": "phi_ship"
+  },
+  {
+    "id": 14,
+    "question": "Sau khi tạo đơn thì bao lâu shipper đến lấy hàng?",
+    "related_questions": [
+      "Khi nào có người đến nhận kiện hàng?",
+      "Thời gian lấy hàng sau khi đặt đơn?",
+      "Shipper đến lấy hàng mất bao lâu?"
+    ],
+    "answer": "Thời gian shipper đến lấy hàng dự kiến: gói Hỏa tốc từ 30 phút – 2 giờ, gói Giao nhanh từ 2–4 giờ, và gói Tiêu chuẩn lấy ngay trong ngày làm việc nếu đặt trước 16:00 (đặt sau 16:00 sẽ lấy vào sáng hôm sau).",
+    "keywords": ["lấy hàng", "đến lấy", "pickup", "bao lâu lấy", "khi nào lấy hàng", "shipper đến lấy"],
+    "category": "thoi_gian"
+  },
+  {
+    "id": 15,
+    "question": "Có đổi địa chỉ giao hàng sau khi tạo đơn được không?",
+    "related_questions": [
+      "Tôi nhập sai địa chỉ, sửa lại thế nào?",
+      "Mình lỡ ghi sai địa chỉ có đổi được không?",
+      "Đổi nơi nhận hàng có được không?",
+      "Muốn giao đơn đến địa chỉ khác thì làm sao?"
+    ],
+    "answer": "Anh/chị được đổi địa chỉ giao hàng miễn phí khi đơn chưa được bàn giao cho shipper. Nếu shipper đã lấy hàng đang đi phát, việc đổi sang địa chỉ mới có thể phát sinh phụ phí chuyển tuyến và cộng thêm thời gian giao. Anh/chị gửi mã đơn và địa chỉ mới để em hỗ trợ nhé!",
+    "keywords": ["đổi địa chỉ", "thay đổi địa chỉ", "sửa địa chỉ", "sai địa chỉ", "giao chỗ khác", "chuyển địa chỉ"],
+    "category": "chung"
+  },
+  {
+    "id": 16,
+    "question": "Có thể thanh toán bằng những cách nào?",
+    "related_questions": [
+      "Thanh toán bằng những hình thức nào vậy?",
+      "Bên mình nhận thanh toán qua ví điện tử không?",
+      "Tôi có thể trả phí ship bằng chuyển khoản không?",
+      "Có thanh toán COD được không?"
+    ],
+    "answer": "Hệ thống hỗ trợ 3 hình thức thanh toán linh hoạt ngay trong khung chat: (1) Tiền mặt trực tiếp cho shipper (COD), (2) Chuyển khoản ngân hàng quét mã VietQR tự động điền nội dung, và (3) Ví điện tử (Momo, ZaloPay).",
+    "keywords": ["thanh toán", "trả tiền", "chuyển khoản", "payment", "hình thức thanh toán", "momo", "zalopay", "vietqr"],
+    "category": "thanh_toan"
+  },
+  {
+    "id": 17,
+    "question": "Bên mình có hỗ trợ đóng gói hàng không?",
+    "related_questions": [
+      "Có thể nhờ đóng thùng giúp không?",
+      "Bên bạn có hỗ trợ đóng thùng hàng giúp không?",
+      "Dịch vụ bọc hàng giá bao nhiêu?",
+      "Có vật liệu chống sốc khi đóng gói không?"
+    ],
+    "answer": "Dạ bên em có dịch vụ hỗ trợ đóng gói chuẩn vận chuyển bằng thùng carton 3–5 lớp, màng xốp hơi (bubble wrap) và mút chống sốc với mức phí tiết kiệm từ 5,000đ đến 20,000đ tùy kích cỡ kiện hàng.",
+    "keywords": ["đóng gói", "đóng thùng", "bọc hàng", "carton", "bao bì", "xốp", "bóng khí", "gói hàng"],
+    "category": "chung"
+  },
+  {
+    "id": 18,
+    "question": "Dịch vụ giao hàng hỏa tốc hoạt động thế nào?",
+    "related_questions": [
+      "Hỏa tốc giao trong bao lâu?",
+      "Giao hàng hỏa tốc là sao?",
+      "Gửi hàng gấp trong ngày được không?",
+      "Khu vực nào có giao hỏa tốc?"
+    ],
+    "answer": "Dịch vụ giao hàng Hỏa tốc ưu tiên lấy và giao thẳng không qua kho trung chuyển: thời gian toàn trình chỉ 2–4 giờ ở Nội thành (từ 45,000đ) và 4–6 giờ ở Ngoại thành (từ 60,000đ), khung giờ phục vụ từ 07:00 đến 21:00 hằng ngày (chưa áp dụng tuyến liên tỉnh).",
+    "keywords": ["hỏa tốc", "giao gấp", "siêu nhanh", "express", "giao ngay", "cần gấp", "giao nhanh nhất"],
+    "category": "thoi_gian"
+  },
+  {
+    "id": 19,
+    "question": "Làm sao để gửi khiếu nại?",
+    "related_questions": [
+      "Tôi muốn phản ánh vấn đề với đơn hàng.",
+      "Tạo khiếu nại ở đâu?",
+      "Làm thế nào để liên hệ hỗ trợ về sự cố?"
+    ],
+    "answer": "Anh/chị chỉ cần nhắn “Tôi muốn khiếu nại” kèm mã vận đơn và số điện thoại tại khung chat, hệ thống sẽ lập tức khởi tạo mã phiếu hỗ trợ (TK-YYMMDD-XXXX) và chuyển bộ phận chăm sóc khách hàng xử lý trong vòng 2–4 giờ làm việc.",
+    "keywords": ["khiếu nại", "complaint", "phàn nàn", "tố cáo", "report", "phản ánh", "không hài lòng"],
+    "category": "chung"
+  },
+  {
+    "id": 20,
+    "question": "Hiện có chương trình khuyến mãi nào không?",
+    "related_questions": [
+      "Có mã giảm phí ship không?",
+      "Hiện tại có voucher giảm giá ship nào không?",
+      "Tôi dùng voucher giao hàng ở đâu?",
+      "Bên mình có ưu đãi cho khách hàng mới không?"
+    ],
+    "answer": "Hiện tại trên hệ thống tự động em chưa ghi nhận mã voucher hay chương trình khuyến mãi cố định. Anh/chị có thể kiểm tra ưu đãi trực tiếp khi lên đơn hoặc bấm Gặp nhân viên để nhận chính sách chiết khấu dành cho shop gửi số lượng lớn nhé!",
+    "keywords": ["khuyến mãi", "giảm giá", "promotion", "voucher", "mã giảm giá", "ưu đãi", "sale", "discount"],
+    "category": "chung"
+  },
+  {
+    "id": 21,
+    "question": "Phí giao hàng ngoại thành và phụ phí cân nặng tính thế nào?",
+    "related_questions": [
+      "Ship ngoại thành giá bao nhiêu?",
+      "Hàng nặng thêm mỗi kg tính bao nhiêu tiền?",
+      "Bảng phụ phí khối lượng kiện hàng?"
+    ],
+    "answer": "Với tuyến Ngoại thành (dưới 1kg), cước cơ bản là 20,000đ (Tiêu chuẩn: 3–4 ngày), 35,000đ (Giao nhanh: 1–2 ngày) và 60,000đ (Hỏa tốc: 4–6 giờ). Phụ phí cân nặng áp dụng chung cho mọi khu vực: ≤ 1kg (+0đ), trên 1–3kg (+5,000đ), trên 3–5kg (+12,000đ), trên 5–10kg (+25,000đ), trên 10–20kg (+45,000đ) và trên 20–30kg (+70,000đ).",
+    "keywords": ["ngoại thành", "phí ngoại thành", "ship ngoại thành", "phụ phí cân nặng", "vượt cân", "nấc cân nặng"],
+    "category": "phi_ship"
+  },
+  {
+    "id": 22,
+    "question": "Những mặt hàng nào bị cấm gửi hoặc hạn chế vận chuyển?",
+    "related_questions": [
+      "Hàng cấm gửi gồm những gì?",
+      "Có nhận gửi chất lỏng, pin sạc hay thực phẩm tươi sống không?"
+    ],
+    "answer": "Theo quy định an toàn bưu chính, bên em không nhận vận chuyển chất cháy nổ, vũ khí, hàng quốc cấm, tiền mặt hoặc động vật sống. Với thực phẩm khô, mỹ phẩm chất lỏng hoặc thiết bị có pin, anh/chị chỉ cần bọc kín chống tràn và chọn giao Nội/Ngoại thành hoặc Giao nhanh để đảm bảo chất lượng.",
+    "keywords": ["hàng cấm", "cấm gửi", "chất nổ", "pin", "chất lỏng", "thực phẩm tươi", "không nhận gửi"],
+    "category": "chung"
+  }
+]
